@@ -1,0 +1,30 @@
+[project]
+name = "credit-risk-intelligence"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "abhinaymeshram01", email = "abhinaymeshram01@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi>=0.165.2",
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "requests>=2.34.2",
+    "scikit-learn==1.6.1",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "streamlit>=1.68.0",
+    "uvicorn[standard]>=0.56.0",
+    "xgboost>=3.4.1",
+]
+
+[project.scripts]
+credit-risk-intelligence = "credit_risk_intelligence:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
