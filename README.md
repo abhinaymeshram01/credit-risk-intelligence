@@ -26,19 +26,19 @@ This project develops a machine learning-based system that:
 
 ### 1. Portfolio Overview
 
-![Portfolio Overview](docs/screenshots/portfolio-overview.png)
+![Portfolio Overview](docs/Screenshots/portfolio-overview.png)
 
 ### 2. Risk Segmentation
 
-![Risk Segmentation](docs/screenshots/risk-segmentation.png)
+![Risk Segmentation](docs/Screenshots/risk-segmentation.png)
 
 ### 3. Customer Default Prediction
 
-![Customer Prediction](docs/screenshots/customer-prediction.png)
+![Customer Prediction](docs/Screenshots/customer-prediction.png)
 
 ### 4. FastAPI Documentation
 
-![FastAPI Swagger UI](docs/screenshots/api-documentation.png)
+![FastAPI Swagger UI](docs/Screenshots/api-documentation.png)
 
 ---
 
@@ -458,4 +458,4 @@ This project is an educational and portfolio-oriented prototype, not a productio
 B.Sc. Information Technology | Machine Learning & Generative AI
 
 - GitHub: [@abhinaymeshram01](https://github.com/abhinaymeshram01)
-- LinkedIn: [Connect with me](https://www.linkedin.com/abhinaymeshram01)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/abhinaymeshram01)
